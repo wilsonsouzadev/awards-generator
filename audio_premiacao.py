@@ -457,7 +457,7 @@ def _perfil_fala(chave: str, idioma: str) -> dict:
             "delta_speed": 0.02,
             "edge_pitch": "+6Hz",
             "prev_text": "She beamed with excitement on stage and celebrated:",
-            "next_text": "What an unforgettable night for K-pop fans everywhere!",
+            "next_text": "What an unforgettable night for everyone watching!",
             "instructions": "Speak with high excitement, joy, and celebratory awards-show energy!",
         }
     if eh_suspense:
