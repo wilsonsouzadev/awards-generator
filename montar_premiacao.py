@@ -61,16 +61,24 @@ COR_TEXTO_2 = (218, 212, 242)
 CROMO_PRATA = ((62, 46, 108), (190, 170, 245), (255, 252, 255))
 CROMO_OURO = ((95, 58, 6), (242, 192, 68), (255, 252, 255))
 
-DAESANG_NOMES = {"ALBUM OF THE YEAR", "SONG OF THE YEAR", "ARTIST OF THE YEAR"}
+DAESANG_NOMES = {
+    "ALBUM OF THE YEAR", "SONG OF THE YEAR", "ARTIST OF THE YEAR",
+    "GAME OF THE YEAR", "MOVIE OF THE YEAR", "FILM OF THE YEAR",
+    "SERIES OF THE YEAR", "ANIME OF THE YEAR", "VIDEO OF THE YEAR",
+    "CREATOR OF THE YEAR", "CHANNEL OF THE YEAR", "PLAYER OF THE YEAR",
+    "ÁLBUM DO ANO", "MÚSICA DO ANO", "ARTISTA DO ANO",
+    "JOGO DO ANO", "FILME DO ANO", "SÉRIE DO ANO", "VÍDEO DO ANO",
+    "MELHOR DO ANO", "GRANDE PRÊMIO",
+}
 
 TEXTOS_UI = {
     "en": {
         "winner": "WINNER",
-        "daesang_winner": "DAESANG WINNER",
+        "daesang_winner": "GRAND PRIZE WINNER",
         "winners": "WINNERS",
         "top2": "FINAL TWO",
-        "top2_daesang": "DAESANG FINAL TWO",
-        "daesang_badge": "DAESANG  •  GRAND PRIZE",
+        "top2_daesang": "GRAND PRIZE FINAL TWO",
+        "daesang_badge": "GRAND PRIZE  •  MAIN AWARD",
         "cat_prog": "CATEGORY {i} OF {n}",
         "most_awards": "MOST AWARDS TONIGHT",
         "wins": "WINS",
@@ -82,11 +90,11 @@ TEXTOS_UI = {
     },
     "pt": {
         "winner": "WINNER",
-        "daesang_winner": "DAESANG WINNER",
+        "daesang_winner": "GRANDE VENCEDOR",
         "winners": "VENCEDORES",
         "top2": "TOP 2 FINALISTAS",
-        "top2_daesang": "FINALISTAS DO DAESANG",
-        "daesang_badge": "DAESANG  •  GRANDE PRÊMIO DA NOITE",
+        "top2_daesang": "FINALISTAS DO GRANDE PRÊMIO",
+        "daesang_badge": "GRANDE PRÊMIO DA NOITE",
         "cat_prog": "CATEGORIA {i} DE {n}",
         "most_awards": "MAIORES VENCEDORES DA NOITE",
         "wins": "VITÓRIAS",
@@ -133,8 +141,11 @@ def ui(chave: str) -> str:
 
 
 def eh_daesang(nome_cat: str, cfg_cat=None) -> bool:
-    if isinstance(cfg_cat, dict) and "daesang" in cfg_cat:
-        return bool(cfg_cat["daesang"])
+    if isinstance(cfg_cat, dict):
+        if "grand_prize" in cfg_cat:
+            return bool(cfg_cat["grand_prize"])
+        if "daesang" in cfg_cat:
+            return bool(cfg_cat["daesang"])
     return nome_cat.strip().upper() in DAESANG_NOMES
 
 
@@ -651,7 +662,7 @@ def criar_cartao_flexivel(L: Layout, c: Cartao, w: int, h: int, raio: int = None
 
 def _linhas_brasao_premiacao() -> tuple:
     """Divide o nome da premiação em 2 linhas curtas e elegantes para o brasão tampa-logo."""
-    bruto = (NOME_PREMIACAO or "K-POP AWARDS").strip().upper()
+    bruto = (NOME_PREMIACAO or "AWARDS SHOW").strip().upper()
     palavras = bruto.split()
     if len(palavras) >= 2:
         meio = max(1, len(palavras) - 2) if palavras[-1].isdigit() and len(palavras) >= 3 else len(palavras) // 2
@@ -2156,7 +2167,7 @@ def gerar_capa_youtube(W: int, H: int, categorias: list, pasta_clips: Path, past
         quadro = Image.composite(Image.new("RGB", (Wc, Hc), COR_OURO), quadro, masc_r.point(lambda v: int(v * 0.28)))
 
         medida = _medida()
-        tit_str = (titulo_premiacao or "K-POP AWARDS").upper()
+        tit_str = (titulo_premiacao or "AWARDS SHOW").upper()
         ft, lt = ajustar_texto(medida, tit_str, 134 * s, True, int(Wc * 0.88), 2, 54 * s)
         cam_tit = camada_cromada(lt, ft, CROMO_OURO, s)
         yt = int(Hc * 0.55) - cam_tit.height // 2
@@ -2678,10 +2689,10 @@ def finalizar_parte(raw: Path, destino: Path, op: Opcoes, eventos=(), clips=(),
 
 def montar_fala_intro(premiacao: str) -> str:
     if IDIOMA_ATUAL == "pt":
-        nome = premiacao or "K-pop Awards"
-        return f"Sejam muito bem-vindos ao {nome}! Hoje nós celebramos os maiores destaques do K-pop! Vamos começar!"
-    nome = premiacao or "the K-pop awards"
-    return f"Welcome to {nome}! Tonight, we celebrate the very best of K-pop! Let's begin!"
+        nome = premiacao or "Awards"
+        return f"Sejam muito bem-vindos ao {nome}! Hoje nós celebramos os grandes destaques do ano! Vamos começar!"
+    nome = premiacao or "the Awards"
+    return f"Welcome to {nome}! Tonight, we celebrate the biggest highlights of the year! Let's begin!"
 
 
 def montar_fala_final() -> str:
@@ -3094,7 +3105,7 @@ def renderizar_intro(L, tmp: Path, destino: Path, op: Opcoes, offset=0.0, fade_i
     facetas = gerar_facetas(L.W, L.H, SEMENTE_FUNDO)
     raw = tmp / "intro_raw.mp4"
     w = Escritor(raw, L)
-    w.escrever_todos(frames_intro(L, fundo, facetas, op.premiacao or "K-POP AWARDS", op.tagline, dur))
+    w.escrever_todos(frames_intro(L, fundo, facetas, op.premiacao or "AWARDS SHOW", op.tagline, dur))
     w.fechar()
     return finalizar_parte(raw, destino, op, eventos, (), sfx_ev, offset, fade_in, fade_out)
 
@@ -3163,7 +3174,7 @@ def main() -> int:
     ap.add_argument("--forcar", default=None, metavar="PARTES",
                     help="Usado junto com --reaproveitar para forçar re-renderizar partes específicas (ex: '3,10,12').")
     ap.add_argument("--premiacao", default=None,
-                    help='Nome da premiação (intro, títulos, brasão tampa-logo e capa). Ex: "MEU K-POP AWARDS 2026"')
+                    help='Nome da premiação (intro, títulos, brasão tampa-logo e capa). Ex: "MELHORES DO ANO 2026"')
     ap.add_argument("--tagline", default=None, help="Frase abaixo do nome na intro (opcional)")
     ap.add_argument("--tempo-indicados", type=float, default=2.6, metavar="SEG",
                     help="Quanto tempo as colunas ficam juntas antes de abrir o painel de posições. Padrão: 2.6")

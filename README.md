@@ -1,6 +1,8 @@
-# 🏆 PKpop Awards — Gerador Automatizado de Premiação de K-Pop em 4K
+# 🏆 Awards Video Generator — Gerador Automatizado de Vídeos de Premiação em 4K
 
-Pipeline automatizado em Python para baixar trechos de MVs em alta definição, gerar narração bilíngue natural + efeitos sonoros procedurais (incluindo cerimônia épica de *Daesangs*), enquadrar rostos automaticamente via IA (YuNet ONNX) e renderizar vídeos completos de premiação de K-Pop em **4K UHD (`3840x2160`)**.
+Motor automatizado em Python para criar vídeos completos de **cerimônias de premiação em 4K UHD (`3840x2160`)** — para Música, Games, Cinema, Séries, Esportes, Animes ou Retrospectivas de Canal — a partir de um simples arquivo JSON de categorias e indicados.
+
+Baixa e recorta trechos de vídeos em alta definição automaticamente, gera narração bilíngue natural + efeitos sonoros procedurais de cerimônia, enquadra rostos por IA (YuNet ONNX) e renderiza tudo pronto para publicação com capítulos e capa.
 
 ![Prévia da Identidade Visual](./previa_identidade.png)
 
@@ -8,16 +10,16 @@ Pipeline automatizado em Python para baixar trechos de MVs em alta definição, 
 
 ## ✨ Principais Recursos
 
-- **🎬 Renderização Completa em 4K UHD (`montar_premiacao.py`):**
-  - Intro animada, transições de categorias, contagem regressiva dos indicados (`5 → 1`), destaque especial dourado para categorias **Daesang** (*Artist / Song / Album of the Year*), revelação do vencedor com confetes e encerramento consolidado.
-  - **Enquadramento Facial Inteligente (`YuNet ONNX`):** Detecta rostos nos clipes para posicionar cortes laterais sem cortar os integrantes.
+- **🎬 Renderização Completa de Cerimônia em 4K UHD (`montar_premiacao.py`):**
+  - Intro animada personalizada, transições de categorias, contagem regressiva anti-spoiler dos indicados (`5 → 1`), cerimônia especial em **Ouro Real** para categorias principais (*Grand Prize* — ex.: Jogo do Ano, Filme do Ano, Álbum/Música/Artista do Ano), revelação do vencedor com confetes e encerramento com placar geral.
+  - **Enquadramento Facial Inteligente (`YuNet ONNX`):** Detecta rostos nos clipes para posicionar cortes laterais sem cortar pessoas em cena.
   - **Reaproveitamento Inteligente (`--reaproveitar`):** Reutiliza categorias já renderizadas na mesma resolução e refaz apenas as categorias alteradas (`--forcar`).
-- **🎙️ Áudio & Locução Bilíngue Pura (`audio_premiacao.py`):**
-  - Separação estrita de idiomas: frases da cerimônia em PT-BR nativo combinadas com pronúncia exata em inglês dos nomes dos grupos, solistas e músicas (dicionário fonético configurável em `indicados.json`).
-  - Suporte a **ElevenLabs** (via variável de ambiente `ELEVENLABS_API_KEY`), **Edge TTS**, **OpenAI TTS** (`OPENAI_API_KEY`) ou voz local do sistema.
-  - Efeitos sonoros procedurais gerados automaticamente (rufos, impacto de revelação, fanfarra de Daesang e trilha ambiente).
+- **🎙️ Áudio & Locução Bilíngue Natural (`audio_premiacao.py`):**
+  - Separação estrita de idiomas: frases de apresentação 100% em PT-BR nativo (ou Inglês) combinadas com pronúncia exata dos títulos estrangeiros (dicionário fonético configurável em `_pronuncias` no JSON).
+  - Suporte a **ElevenLabs** (via `ELEVENLABS_API_KEY`), **Edge TTS**, **OpenAI TTS** (`OPENAI_API_KEY`) ou voz nativa do sistema.
+  - Efeitos sonoros procedurais gerados automaticamente (rufos, suspense de finalistas, fanfarra de Grande Prêmio e trilha de fundo).
 - **✂️ Download e Corte em Lote (`yt_lote.py`):**
-  - Baixa e recorta em paralelo os trechos exatos dos MVs/performances definidos em `indicados.json` em altíssima qualidade via `yt-dlp` + `ffmpeg`.
+  - Baixa e recorta em paralelo os trechos exatos dos vídeos definidos no JSON em alta qualidade via `yt-dlp` + `ffmpeg`.
 
 ---
 
@@ -34,16 +36,20 @@ Pipeline automatizado em Python para baixar trechos de MVs em alta definição, 
 
 ## 🚀 Uso Rápido
 
-1. **Baixar e recortar os clipes das categorias (`indicados.json`):**
+1. **Baixar e recortar os clipes das categorias definidas no JSON:**
    ```bash
    python yt_lote.py indicados.json
    ```
 
-2. **Gerar o vídeo completo da premiação em 4K (Português):**
+2. **Gerar o vídeo completo da premiação em 4K (Português ou Inglês):**
    ```bash
-   python montar_premiacao.py indicados.json -i pt --tts auto -r 3840x2160 --reaproveitar --premiacao "MEU K-POP AWARDS 2026"
+   python montar_premiacao.py indicados.json -i pt --tts auto -r 3840x2160 --reaproveitar --premiacao "MELHORES DO ANO 2026"
    ```
-   *(Se a variável de ambiente `ELEVENLABS_API_KEY` estiver definida, o modo `auto` utiliza automaticamente a voz oficial no ElevenLabs; caso contrário, utiliza `edge-tts`).*
+
+3. **Gerar apenas a capa/thumbnail em alta resolução:**
+   ```bash
+   python montar_premiacao.py indicados.json --premiacao "MELHORES DO ANO 2026" --gerar-capa capa.png
+   ```
 
 ---
 
@@ -51,7 +57,7 @@ Pipeline automatizado em Python para baixar trechos de MVs em alta definição, 
 
 - `montar_premiacao.py` — Motor gráfico 4K, layout, animações, detecção facial e renderização `ffmpeg`
 - `audio_premiacao.py` — Síntese de efeitos sonoros de cerimônia, locução TTS e mixagem de áudio
-- `yt_lote.py` — Downloader e cortador paralelo de MVs via `yt-dlp`
-- `indicados.json` — Configuração das categorias, indicados, tempos de corte e pronúncias customizadas
+- `yt_lote.py` — Downloader e cortador paralelo de clipes via `yt-dlp`
+- `indicados.json` — Exemplo completo de configuração de categorias, indicados, cortes e pronúncias
 - `_modelos/face_detection_yunet_2023mar.onnx` — Modelo leve de detecção facial OpenCV YuNet
 - `tests/test_audit.py` — Suíte automatizada de auditoria de segurança, sintaxe e validação de dados
