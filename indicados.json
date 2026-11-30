@@ -1,0 +1,583 @@
+{
+  "_pronuncias": {
+    "AESPA": "Aespa",
+    "KIIIKIII": "Kee-Kee",
+    "IDLE": "Eye-dle",
+    "MEOVV": "Meow",
+    "HEARTS2HEARTS": "Hearts to Hearts",
+    "NAYEON": "Nah-yeon",
+    "WINTER/KARINA": "Winter and Karina",
+    "WINTER AND KARINA": "Winter and Karina",
+    "WINTER": "Winter",
+    "RESCENE": "Re-scene",
+    "ILLIT": "Eye-lit",
+    "YENA": "Yeh-na",
+    "YUNA": "Yoo-na",
+    "CHAERYEONG": "Chae-ryeong",
+    "LEE CHAEYEON": "Lee Chae-yeon",
+    "A20LITE": "A twenty Lite",
+    "A20SOUL": "A twenty Soul",
+    "TUIDE": "Tweed",
+    "HYORISSO": "Hyo-ri-sso",
+    "NING NING": "Ning-ning",
+    "NING NING SOLO": "Ning-ning Solo",
+    "ATEEZ": "Ay-teez",
+    "IVE": "Eye-ve",
+    "KDA": "Kay Dee Ay",
+    "LE SSERAFIM": "Le Sserafim",
+    "NMIXX": "En-mixx",
+    "SKAIWATER": "Skai-water",
+    "PABLLO VITTAR": "Pabllo Vittar",
+    "G-DRAGON": "Gee-Dragon",
+    "JENNIE": "Jennie",
+    "KATSEYE": "Katseye",
+    "BESTIE": "Bestie",
+    "HEART OF WOMAN": "Heart of Woman",
+    "AESPA FEAT G-DRAGON": "Aespa featuring Gee-Dragon",
+    "AESPA IN BRAZIL": "Aespa in Brazil",
+    "IDLE FEAT SKAIWATER": "Eye-dle featuring Skai-water",
+    "LE SSERAFIM x ILLIT x KATSEYE": "Le Sserafim, Eye-lit, and Katseye",
+    "NMIXX FEAT PABLLO VITTAR": "En-mixx featuring Pabllo Vittar",
+    "TAME IMPALA FEAT JENNIE": "Tame Impala featuring Jennie",
+    "TAME IMPALE FEAT JENNIE": "Tame Impala featuring Jennie",
+    "BAD": "Bad",
+    "IT'S ME": "It's Me",
+    "ITS ME": "It's Me",
+    "ICONIC HEART": "Eye-conic Heart",
+    "Hit 'Em": "Hit Em",
+    "Hit 'Em’": "Hit Em",
+    "LOVESICK": "Love-sick",
+    "DDI RO RI": "Dee-ro-ri",
+    "BANG BANG": "Bang Bang",
+    "WDA (WHOLE DIFFERENT ANIMAL)": "Double U Dee Ay, Whole Different Animal",
+    "WDA (WHOLE DIFFERENTE ANIMAL)": "Double U Dee Ay, Whole Different Animal",
+    "MONO": "Moh-noh",
+    "FIRESTARTER": "Fire-starter",
+    "LOVE OPTIONS": "Love Options",
+    "GRWM": "Gee Are Double U Em",
+    "DIVE WITH ME": "Dyve With Me",
+    "IN MY HANDS": "In My Hands",
+    "SHAKIN": "Shay-kin",
+    "BOY": "Boy",
+    "ATTITUDE": "Atti-tood",
+    "DRACULA": "Drack-yuh-lah",
+    "ICONIC BY MISTAKE": "Eye-conic By Mistake",
+    "TIC TIC": "Tick Tick",
+    "I Love You But I Gotta Let You Go": "I Love You, But I Gotta Let You Go",
+    "LEMONADE": "Lemo-nayd",
+    "HEART BYTE": "Heart Byte",
+    "BITE NOW": "Bite Now",
+    "NA-sty": "Nasty",
+    "SERENADE": "Sere-nayd",
+    "SADDLE UP": "Saddle Up",
+    "404 (NEW ERA)": "Four oh four, New Era",
+    "RUDE": "Rood",
+    "IU": "Eye You",
+    "DEAR MY CRAZY SOULMATE": "Dear My Crazy Soulmate",
+    "MAMIHLAPINATAPAI": "Mah-mee-lah-pee-nah-tah-pie",
+    "DELULU PACK": "Deh-loo-loo Pack",
+    "MVI (MOST VALUABLE IDOL)": "Most Valuable Idol",
+    "BEST OST": "Best O S T",
+    "BEST MV": "Best Music Video",
+    "BEST BSIDE": "Best B-Side"
+  },
+  "_categorias_pt": {
+    "BEST CHOREOGRAPHY": "Melhor Coreografia",
+    "TREND OF THE YEAR": "Trend do Ano",
+    "BEST MV": "Melhor Music Video",
+    "HOT TREND OF THE YEAR": "Hot Trend do Ano",
+    "BEST BSIDE": "Melhor B-Side",
+    "BEST OST": "Melhor Trilha Sonora",
+    "BEST COLLABORATION": "Melhor Colaboração",
+    "BEST CONCEPT": "Melhor Conceito",
+    "BEST ROOKIE": "Melhor Rookie",
+    "TOUR MOMENT": "Momento de Turnê",
+    "BEST SOLOIST": "Melhor Solista",
+    "MVI (MOST VALUABLE IDOL)": "Most Valuable Idol",
+    "BEST GIRL GROUP": "Melhor Grupo Feminino",
+    "ALBUM OF THE YEAR": "Álbum do Ano",
+    "SONG OF THE YEAR": "Música do Ano",
+    "ARTIST OF THE YEAR": "Artista do Ano"
+  },
+  "BEST CHOREOGRAPHY": {
+    "ordenar_por": "musica",
+    "indicados": [
+      {
+        "grupo": "ATEEZ",
+        "musica": "BAD",
+        "posicao": 3,
+        "url": "https://www.youtube.com/watch?v=-q_S27LbNKU",
+        "inicio": "2:40",
+        "fim": "3:03"
+      },
+      {
+        "grupo": "ILLIT",
+        "musica": "IT'S ME",
+        "posicao": 4,
+        "url": "https://www.youtube.com/watch?v=lOpdrEgmYzY",
+        "inicio": "1:47",
+        "fim": "2:07"
+      },
+      {
+        "grupo": "HEARTS2HEARTS",
+        "musica": "ICONIC HEART",
+        "posicao": 2,
+        "url": "https://www.youtube.com/watch?v=An0vA4ZLqkk",
+        "inicio": "0:51",
+        "fim": "1:19"
+      },
+      {
+        "grupo": "MEOVV",
+        "musica": "Hit 'Em",
+        "posicao": 1,
+        "url": "https://www.youtube.com/watch?v=vYq_Xzj8HUM",
+        "inicio": "2:00",
+        "fim": "2:22"
+      },
+      {
+        "grupo": "CHAERYEONG",
+        "musica": "LOVESICK",
+        "posicao": 5,
+        "url": "https://www.youtube.com/watch?v=XvISxn5u8jk",
+        "inicio": "2:30",
+        "fim": "3:00"
+      }
+    ]
+  },
+  "TREND OF THE YEAR": {
+    "ordenar_por": "grupo",
+    "indicados": [
+      {
+        "grupo": "RESCENE",
+        "posicao": 1,
+        "url": "https://www.youtube.com/watch?v=9XttLI0oH0I",
+        "inicio": "0:37",
+        "fim": "1:02"
+      }
+    ]
+  },
+  "BEST MV": {
+    "ordenar_por": "musica",
+    "indicados": [
+      {
+        "grupo": "MEOVV",
+        "musica": "DDI RO RI",
+        "posicao": 4,
+        "url": "https://www.youtube.com/watch?v=aHM2RKeMaeM",
+        "inicio": "2:32",
+        "fim": "2:56"
+      },
+      {
+        "grupo": "IVE",
+        "musica": "BANG BANG",
+        "posicao": 2,
+        "url": "https://www.youtube.com/watch?v=9qkpcLK422o",
+        "inicio": "2:28",
+        "fim": "2:48"
+      },
+      {
+        "grupo": "AESPA",
+        "musica": "WDA (WHOLE DIFFERENT ANIMAL)",
+        "posicao": 1,
+        "url": "https://www.youtube.com/watch?v=iTJSbJtS8MU",
+        "inicio": "0:15",
+        "fim": "0:40"
+      },
+      {
+        "grupo": "IDLE",
+        "musica": "MONO",
+        "posicao": 5,
+        "url": "https://www.youtube.com/watch?v=DYgE3SGPEqk",
+        "inicio": "1:18",
+        "fim": "1:51"
+      },
+      {
+        "grupo": "IU",
+        "musica": "DEAR MY CRAZY SOULMATE",
+        "posicao": 3,
+        "url": "https://www.youtube.com/watch?v=RdUV9Ms5GM4&list=RDRdUV9Ms5GM4&start_radio=1",
+        "inicio": "0:39",
+        "fim": "1:31"
+      }
+    ]
+  },
+  "HOT TREND OF THE YEAR": {
+    "ordenar_por": "musica",
+    "indicados": [
+      {
+        "grupo": "BESTie",
+        "musica": "LOVE OPTIONS",
+        "posicao": 1,
+        "url": "https://www.youtube.com/watch?v=FVNI7zBuk-4",
+        "inicio": "1:04",
+        "fim": "1:34"
+      }
+    ]
+  },
+  "BEST BSIDE": {
+    "ordenar_por": "musica",
+    "indicados": [
+      {
+        "grupo": "ILLIT",
+        "musica": "GRWM",
+        "posicao": 2,
+        "url": "https://www.youtube.com/watch?v=BxiGKSE4Jzg",
+        "inicio": "0:58",
+        "fim": "1:22"
+      },
+      {
+        "grupo": "HEART OF WOMAN",
+        "musica": "DIVE WITH ME",
+        "posicao": 1,
+        "url": "https://www.youtube.com/watch?v=gAc9c64OY_I",
+        "inicio": "1:37",
+        "fim": "1:58"
+      },
+      {
+        "grupo": "MEOVV",
+        "musica": "IN MY HANDS",
+        "posicao": 4,
+        "url": "https://www.youtube.com/watch?v=9ARSmN2Fj7s",
+        "inicio": "1:52",
+        "fim": "2:20"
+      },
+      {
+        "grupo": "AESPA",
+        "musica": "SHAKIN",
+        "posicao": 3,
+        "url": "https://www.youtube.com/watch?v=IPzv0xVWPTM",
+        "inicio": "1:28",
+        "fim": "1:51"
+      },
+      {
+        "grupo": "NAYEON",
+        "musica": "BOY",
+        "posicao": 5,
+        "url": "https://www.youtube.com/watch?v=QrxDetnioXA",
+        "inicio": "2:19",
+        "fim": "2:38"
+      }
+    ]
+  },
+  "BEST OST": {
+    "ordenar_por": "musica",
+    "indicados": [
+      {
+        "grupo": "AESPA",
+        "musica": "ATTITUDE",
+        "posicao": 1,
+        "url": "https://www.youtube.com/watch?v=1zgsM9fC61M",
+        "inicio": "0:46",
+        "fim": "1:06"
+      }
+    ]
+  },
+  "BEST COLLABORATION": {
+    "ordenar_por": "grupo",
+    "indicados": [
+      {
+        "grupo": "TAME IMPALA FEAT JENNIE",
+        "musica": "DRACULA",
+        "posicao": 3,
+        "url": "https://www.youtube.com/watch?v=0UPDBODtxzw",
+        "inicio": "1:07",
+        "fim": "1:38"
+      },
+      {
+        "grupo": "AESPA FEAT G-DRAGON",
+        "musica": "WDA (WHOLE DIFFERENT ANIMAL)",
+        "posicao": 1,
+        "url": "https://www.youtube.com/watch?v=iTJSbJtS8MU",
+        "inicio": "2:15",
+        "fim": "2:45"
+      },
+      {
+        "grupo": "LE SSERAFIM x ILLIT x KATSEYE",
+        "musica": "ICONIC BY MISTAKE",
+        "posicao": 4,
+        "url": "https://www.youtube.com/watch?v=27C4pfRsf9g",
+        "inicio": "1:00",
+        "fim": "1:16"
+      },
+      {
+        "grupo": "NMIXX FEAT PABLLO VITTAR",
+        "musica": "TIC TIC",
+        "posicao": 5,
+        "url": "https://www.youtube.com/watch?v=1tkjwhhYIFU",
+        "inicio": "1:34",
+        "fim": "1:54"
+      },
+      {
+        "grupo": "IDLE FEAT SKAIWATER",
+        "musica": "MONO",
+        "posicao": 2,
+        "url": "https://www.youtube.com/watch?v=sfdwyJFsu1U",
+        "inicio": "2:10",
+        "fim": "2:36"
+      }
+    ]
+  },
+  "BEST CONCEPT": {
+    "ordenar_por": "grupo",
+    "indicados": [
+      {
+        "grupo": "NING NING",
+        "musica": "I Love You But I Gotta Let You Go",
+        "posicao": 1,
+        "url": "https://www.youtube.com/watch?v=TBo5_MMKrAI",
+        "inicio": "2:06",
+        "fim": "2:22"
+      }
+    ]
+  },
+  "BEST ROOKIE": {
+    "ordenar_por": "grupo",
+    "indicados": [
+      {
+        "grupo": "A20LITE",
+        "posicao": 2,
+        "url": "https://www.youtube.com/watch?v=D968qfUZMUE",
+        "inicio": "0:58",
+        "fim": "1:20"
+      },
+      {
+        "grupo": "A20SOUL",
+        "posicao": 5,
+        "url": "https://www.youtube.com/watch?v=IAURqrShEUQ",
+        "inicio": "3:14",
+        "fim": "3:40"
+      },
+      {
+        "grupo": "TUIDE",
+        "posicao": 3,
+        "url": "https://www.youtube.com/watch?v=46h0LvDHgIs",
+        "inicio": "2:09",
+        "fim": "2:39"
+      },
+      {
+        "grupo": "HYORISSO",
+        "posicao": 4,
+        "url": "https://www.youtube.com/watch?v=oAwzFFEYm38",
+        "inicio": "0:55",
+        "fim": "1:16"
+      },
+      {
+        "grupo": "HEART OF WOMAN",
+        "posicao": 1,
+        "url": "https://www.youtube.com/watch?v=L2sTmT1I2C0",
+        "inicio": "0:32",
+        "fim": "0:52"
+      }
+    ]
+  },
+  "BEST SOLOIST": {
+    "ordenar_por": "grupo",
+    "indicados": [
+      {
+        "grupo": "YENA",
+        "posicao": 1,
+        "url": "https://www.youtube.com/watch?v=NOiyDlWl534",
+        "inicio": "1:00",
+        "fim": "1:19"
+      },
+      {
+        "grupo": "YUNA",
+        "posicao": 2,
+        "url": "https://www.youtube.com/watch?v=x0FwbTiD3iA",
+        "inicio": "0:32",
+        "fim": "0:52"
+      },
+      {
+        "grupo": "CHAERYEONG",
+        "posicao": 4,
+        "url": "https://www.youtube.com/watch?v=pe-rk1ekb4w",
+        "inicio": "1:05",
+        "fim": "1:27"
+      },
+      {
+        "grupo": "NAYEON",
+        "posicao": 3,
+        "url": "https://www.youtube.com/watch?v=0JQ9k6kcKVs",
+        "inicio": "0:27",
+        "fim": "0:50"
+      },
+      {
+        "grupo": "LEE CHAEYEON",
+        "posicao": 5,
+        "url": "https://www.youtube.com/watch?v=kxa11rqAu1g",
+        "inicio": "0:57",
+        "fim": "1:15"
+      }
+    ]
+  },
+  "BEST GIRL GROUP": {
+    "ordenar_por": "grupo",
+    "indicados": [
+      {
+        "grupo": "HEART OF WOMAN",
+        "posicao": 1,
+        "url": "https://www.youtube.com/watch?v=h8HGbj0enmg",
+        "inicio": "1:37",
+        "fim": "1:56"
+      },
+      {
+        "grupo": "ILLIT",
+        "posicao": 4,
+        "url": "https://www.youtube.com/watch?v=bMhDJ0S0OBA",
+        "inicio": "0:44",
+        "fim": "1:02"
+      },
+      {
+        "grupo": "HEARTS2HEARTS",
+        "posicao": 5,
+        "url": "https://www.youtube.com/watch?v=chl0R8C4NJ8",
+        "inicio": "1:33",
+        "fim": "2:00"
+      },
+      {
+        "grupo": "KIIIKIII",
+        "posicao": 2,
+        "url": "https://www.youtube.com/watch?v=UsbRoaH6y-Q",
+        "inicio": "0:36",
+        "fim": "0:58"
+      },
+      {
+        "grupo": "AESPA",
+        "posicao": 3,
+        "url": "https://www.youtube.com/watch?v=inxzQt78lOk",
+        "inicio": "2:03",
+        "fim": "2:21"
+      }
+    ]
+  },
+  "ALBUM OF THE YEAR": {
+    "ordenar_por": "musica",
+    "indicados": [
+      {
+        "grupo": "AESPA",
+        "musica": "LEMONADE",
+        "posicao": 2,
+        "url": "https://www.youtube.com/watch?v=83C3TZ4Zm_o",
+        "inicio": "1:07",
+        "fim": "1:25"
+      },
+      {
+        "grupo": "HEART OF WOMAN",
+        "musica": "HEART BYTE",
+        "posicao": 1,
+        "url": "https://www.youtube.com/watch?v=zH78DTi4VHQ",
+        "inicio": "0:51",
+        "fim": "1:11"
+      },
+      {
+        "grupo": "MEOVV",
+        "musica": "BITE NOW",
+        "posicao": 5,
+        "url": "https://www.youtube.com/watch?v=9ARSmN2Fj7s",
+        "inicio": "0:32",
+        "fim": "0:47"
+      },
+      {
+        "grupo": "ILLIT",
+        "musica": "MAMIHLAPINATAPAI",
+        "posicao": 3,
+        "url": "https://www.youtube.com/watch?v=BxiGKSE4Jzg",
+        "inicio": "0:58",
+        "fim": "1:22"
+      },
+      {
+        "grupo": "KIIIKIII",
+        "musica": "DELULU PACK",
+        "posicao": 4,
+        "url": "https://www.youtube.com/watch?v=BTlj6Sls7KE",
+        "inicio": "1:58",
+        "fim": "2:15"
+      }
+    ]
+  },
+  "SONG OF THE YEAR": {
+    "ordenar_por": "musica",
+    "indicados": [
+      {
+        "grupo": "WINTER AND KARINA",
+        "musica": "SERENADE",
+        "posicao": 1,
+        "url": "https://www.youtube.com/watch?v=F32xWIL0eRY",
+        "inicio": "1:23",
+        "fim": "1:46"
+      },
+      {
+        "grupo": "WINTER",
+        "musica": "SADDLE UP",
+        "posicao": 2,
+        "url": "https://www.youtube.com/watch?v=C5XZL5nmcTM",
+        "inicio": "0:01",
+        "fim": "0:21"
+      },
+      {
+        "grupo": "KIIIKIII",
+        "musica": "404 (NEW ERA)",
+        "posicao": 4,
+        "url": "https://www.youtube.com/watch?v=zhHB4dZTChw",
+        "inicio": "1:24",
+        "fim": "1:41"
+      },
+      {
+        "grupo": "HEARTS2HEARTS",
+        "musica": "RUDE",
+        "posicao": 3,
+        "url": "https://www.youtube.com/watch?v=F7sGJVUrkjQ",
+        "inicio": "2:46",
+        "fim": "3:04"
+      },
+      {
+        "grupo": "IDLE",
+        "musica": "MONO",
+        "posicao": 5,
+        "url": "https://www.youtube.com/watch?v=DYgE3SGPEqk",
+        "inicio": "0:43",
+        "fim": "1:02"
+      }
+    ]
+  },
+  "ARTIST OF THE YEAR": {
+    "ordenar_por": "grupo",
+    "indicados": [
+      {
+        "grupo": "AESPA",
+        "posicao": 1,
+        "url": "https://www.youtube.com/watch?v=83C3TZ4Zm_o",
+        "inicio": "1:08",
+        "fim": "1:40"
+      },
+      {
+        "grupo": "HEART OF WOMAN",
+        "posicao": 2,
+        "url": "https://www.youtube.com/watch?v=h8HGbj0enmg",
+        "inicio": "1:37",
+        "fim": "1:56"
+      },
+      {
+        "grupo": "KIIIKIII",
+        "posicao": 3,
+        "url": "https://www.youtube.com/watch?v=zhHB4dZTChw",
+        "inicio": "1:26",
+        "fim": "1:41"
+      },
+      {
+        "grupo": "HEARTS2HEARTS",
+        "posicao": 5,
+        "url": "https://www.youtube.com/watch?v=F7sGJVUrkjQ",
+        "inicio": "2:34",
+        "fim": "2:47"
+      },
+      {
+        "grupo": "ILLIT",
+        "posicao": 4,
+        "url": "https://www.youtube.com/watch?v=bMhDJ0S0OBA",
+        "inicio": "0:44",
+        "fim": "1:02"
+      }
+    ]
+  }
+}
