@@ -4,6 +4,8 @@ Motor automatizado em Python para criar vídeos completos de **cerimônias de pr
 
 Baixa e recorta trechos de vídeos em alta definição automaticamente, gera narração bilíngue natural + efeitos sonoros procedurais de cerimônia, enquadra rostos por IA (YuNet ONNX) e renderiza tudo pronto para publicação com capítulos e capa.
 
+> 📖 **Novo por aqui?** Leia o **[Tutorial Completo Passo a Passo (`TUTORIAL.md`)](./TUTORIAL.md)** para aprender a configurar suas categorias, vozes, cortes locais/YouTube e renderização 4K!
+
 ![Prévia da Identidade Visual](./previa_identidade.png)
 
 ---
