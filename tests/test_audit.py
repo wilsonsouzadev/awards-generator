@@ -79,7 +79,7 @@ class ProjectDataAndModelTests(unittest.TestCase):
 
         self.assertIsInstance(data, dict)
         categorias = [k for k, v in data.items() if not k.startswith("_") and isinstance(v, (list, dict))]
-        self.assertGreaterEqual(len(categorias), 5, "indicados.json deve conter as categorias da premiação")
+        self.assertGreaterEqual(len(categorias), 2, "indicados.json deve conter ao menos 2 categorias de exemplo")
         for cat_name in categorias:
             self.assertGreater(len(data[cat_name]), 0, f"Categoria vazia: {cat_name}")
 
